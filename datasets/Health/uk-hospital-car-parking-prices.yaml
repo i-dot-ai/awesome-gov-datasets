@@ -1,0 +1,27 @@
+name: UK Hospital Car Parking Prices
+description: Visitor car parking prices and free parking rules at UK hospitals, compiled from each NHS trust or health board's own pages. Every row has its source link and the date it was checked.
+source_url: https://visitinghospitals.com/data
+open_data: true
+made_by_ukgov: false
+topic: Health
+subtopics:
+  - Hospitals
+  - Parking
+  - Patients and visitors
+format: CSV
+is_active: true
+last_updated: 2026-12-16
+update_frequency: Monthly
+licence: CC BY 4.0
+coverage:
+  spatial: United Kingdom
+tags:
+  - nhs
+  - hospitals
+  - car parking
+  - parking charges
+  - blue badge
+use_case_ideas:
+  - Compare hospital parking charges across trusts, regions and the four UK nations
+  - Track which hospitals offer free parking to carers, Blue Badge holders and frequent visitors
+  - Map the cost of a hospital visit for patients and families
