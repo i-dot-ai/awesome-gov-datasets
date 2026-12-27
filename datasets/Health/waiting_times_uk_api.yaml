@@ -1,0 +1,42 @@
+name: Waiting Times UK API
+description: Free, no-auth JSON and CSV API of monthly NHS England Referral to Treatment (RTT) hospital waiting times across 142 NHS trusts and 23 specialties, under Open Government Licence v3.0 (attribution to Waiting Times UK required).
+source_url: https://api.waitingtimesuk.co.uk/
+open_data: true
+made_by_ukgov: false
+topic: Health
+subtopics:
+  - Health
+  - NHS
+  - Waiting times
+format: JSON/CSV
+is_active: true
+update_frequency: Monthly
+licence: Open Government Licence v3.0
+coverage:
+  spatial: England
+tags:
+  - nhs
+  - rtt
+  - hospital waiting times
+  - api
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
